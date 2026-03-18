@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Pipenv
+Pipfile.lock
+
+# Pyright
+.pyright/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# SQLite
+*.db
+
+# Mac
+.DS_Store
+
+# mypy
+.mypy_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Pytest
+.pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# FastAPI / Uvicorn
+uvicorn.log
+
+# Misc
+*.env
+*.env.*
